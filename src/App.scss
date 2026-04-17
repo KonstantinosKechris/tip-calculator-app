@@ -31,3 +31,25 @@ body {
     }
   }
 }
+
+@media (max-width: 576px) {
+  .main-wrapper {
+    flex-direction: column;
+    padding: 1em !important;
+  }
+  .heading-text {
+    margin: 0.5em 0;
+  }
+
+  .info-container {
+    width: 100% !important;
+    h2 {
+      margin: 0.25em 0;
+    }
+  }
+
+  .tip-container {
+    width: 100% !important;
+    padding: 0 !important;
+  }
+}

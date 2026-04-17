@@ -29,3 +29,15 @@ p.active {
   background-color: #26c2ae; /* ή όποιο χρώμα θέλεις */
   color: #00474b;
 }
+
+@media (max-width: 576px) {
+  .buttons-wrapper {
+    button {
+      margin-bottom: 0.25em;
+    }
+  }
+
+  .tip-wrapper {
+    padding: 1em;
+  }
+}

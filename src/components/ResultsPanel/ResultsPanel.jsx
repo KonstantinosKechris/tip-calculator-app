@@ -7,7 +7,7 @@ function ResultsPanel({
   buttonText,
 }) {
   return (
-    <div>
+    <div className="tip-wrapper">
       <div className="tip-amount">
         <div className="tip-amount-wording">
           <div className="info">

@@ -1,5 +1,4 @@
 import { useState } from "react";
-import "./App.css";
 import BillSection from "./components/BillSection/BillSection";
 import TipSelection from "./components/TipSelection/TipSelection";
 import InfoMessage from "./components/InfoMessage/InfoMessage";

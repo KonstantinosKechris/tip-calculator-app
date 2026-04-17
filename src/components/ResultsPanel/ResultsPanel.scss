@@ -66,3 +66,25 @@
     }
   }
 }
+
+@media (max-width: 576px) {
+  .tip-amount {
+    .tip-amount-wording {
+      .text {
+        font-size: 50px;
+      }
+    }
+  }
+
+  .total-amount {
+    .total-amount-wording {
+      .text {
+        font-size: 50px;
+      }
+    }
+  }
+
+  .calc-reset-btn-wrapper {
+    margin-top: 1em;
+  }
+}
