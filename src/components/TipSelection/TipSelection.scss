@@ -1,0 +1,31 @@
+.buttons-wrapper {
+  display: flex;
+}
+
+.buttons-wrapper button {
+  display: block;
+}
+
+.buttons-wrapper {
+  gap: 1em;
+}
+
+.buttons-wrapper button {
+  padding: 0.5em 0;
+  font-size: 20px;
+  border: none;
+  border-radius: 0.5em;
+  margin-bottom: 1em;
+  text-align: center;
+  min-width: 100px;
+  background-color: #00474b;
+  color: white;
+  font-weight: 600;
+  font-family: "Space Mono", monospace;
+}
+
+.buttons-wrapper button.active,
+p.active {
+  background-color: #26c2ae; /* ή όποιο χρώμα θέλεις */
+  color: #00474b;
+}

@@ -1,0 +1,33 @@
+body {
+  background-color: #c5e4e7;
+  font-family: "Space Mono", monospace;
+  max-width: 1000px;
+  margin: 0 auto;
+
+  .heading-text {
+    color: #3d6666;
+    text-align: center;
+  }
+
+  .main-wrapper {
+    display: flex;
+    background-color: white;
+    border-radius: 1em;
+    padding: 2em;
+    gap: 1em;
+
+    .info-container {
+      width: 50%;
+      h2 {
+        color: #3d6666;
+        font-size: 18px;
+      }
+    }
+    .tip-container {
+      width: 50%;
+      background-color: #00474b;
+      border-radius: 1em;
+      padding: 0 1em;
+    }
+  }
+}
